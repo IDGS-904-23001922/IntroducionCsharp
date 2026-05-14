@@ -3,24 +3,60 @@
   "WorkspaceRootPath": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|c:\\users\\oscar\\documents\\desarrollo web\\introduccionc#sharp\\introduccionc#sharp\\models\\practica2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\practica2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\views\\distancia\\distancia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\views\\distancia\\distancia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|c:\\users\\oscar\\documents\\desarrollo web\\introduccionc#sharp\\introduccionc#sharp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\controllers\\distanciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\controllers\\distanciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|c:\\users\\oscar\\documents\\desarrollo web\\introduccionc#sharp\\introduccionc#sharp\\models\\peliculasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\peliculasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|c:\\users\\oscar\\documents\\desarrollo web\\introduccionc#sharp\\introduccionc#sharp\\views\\multiplicacion\\multiplicar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\views\\multiplicacion\\multiplicar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|c:\\users\\oscar\\documents\\desarrollo web\\introduccionc#sharp\\introduccionc#sharp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\controllers\\multiplicacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\controllers\\multiplicacioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\models\\distancia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\distancia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\models\\practica1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\practica1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\models\\multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\multiplicacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\controllers\\pruebacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\controllers\\pruebacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\views\\prueba\\muestrapeliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\views\\prueba\\muestrapeliculas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\services\\peliculasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\services\\peliculasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\models\\practica2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\practica2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\app_start\\webapiconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\views\\prueba\\suma.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -29,10 +65,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\controllers\\pruebacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|solutionrelative:introduccionc#sharp\\controllers\\pruebacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F234B9AF-2FEB-4E87-B277-6F1BEA828992}|IntroduccionC#sharp\\IntroduccionC#sharp.csproj|C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\introduccionc#sharp\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -46,7 +78,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -54,59 +86,142 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PeliculasService.cs",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\PeliculasService.cs",
-              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\PeliculasService.cs",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\PeliculasService.cs",
-              "RelativeToolTip": "IntroduccionC#sharp\\Models\\PeliculasService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T02:36:58.182Z",
+              "DocumentIndex": 0,
+              "Title": "Distancia.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Distancia\\Distancia.cshtml",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Views\\Distancia\\Distancia.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Distancia\\Distancia.cshtml",
+              "RelativeToolTip": "IntroduccionC#sharp\\Views\\Distancia\\Distancia.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvyEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T18:45:18.997Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Pelicula.cs",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Pelicula.cs",
-              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Pelicula.cs",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Pelicula.cs",
-              "RelativeToolTip": "IntroduccionC#sharp\\Models\\Pelicula.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Title": "DistanciaController.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\DistanciaController.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Controllers\\DistanciaController.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\DistanciaController.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Controllers\\DistanciaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T02:29:39.377Z",
+              "WhenOpened": "2026-05-13T18:24:57Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
+              "Title": "Practica1.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Practica1.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Practica1.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Practica1.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Models\\Practica1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:28:53.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PruebaController.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\PruebaController.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Controllers\\PruebaController.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\PruebaController.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Controllers\\PruebaController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:08:27.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MultiplicacionController.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\MultiplicacionController.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Controllers\\MultiplicacionController.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\MultiplicacionController.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Controllers\\MultiplicacionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T20:14:47.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Multiplicacion.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Multiplicacion.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Multiplicacion.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Multiplicacion.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Models\\Multiplicacion.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T20:16:07.719Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Distancia.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Distancia.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Distancia.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Distancia.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Models\\Distancia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T18:35:00.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Multiplicar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Multiplicacion\\Multiplicar.cshtml",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Views\\Multiplicacion\\Multiplicar.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Multiplicacion\\Multiplicar.cshtml",
+              "RelativeToolTip": "IntroduccionC#sharp\\Views\\Multiplicacion\\Multiplicar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T20:31:11.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MuestraPeliculas.cshtml",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Prueba\\MuestraPeliculas.cshtml",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Views\\Prueba\\MuestraPeliculas.cshtml",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Prueba\\MuestraPeliculas.cshtml",
+              "RelativeToolTip": "IntroduccionC#sharp\\Views\\Prueba\\MuestraPeliculas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-07T23:46:13.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PeliculasService.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Services\\PeliculasService.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Services\\PeliculasService.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Services\\PeliculasService.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Services\\PeliculasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:36:58.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Practica2.cs",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Practica2.cs",
               "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Practica2.cs",
               "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Practica2.cs",
               "RelativeToolTip": "IntroduccionC#sharp\\Models\\Practica2.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-07T02:26:52.598Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-07T02:26:52.598Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WebApiConfig.cs",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
-              "RelativeDocumentMoniker": "IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
-              "RelativeToolTip": "IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-01T05:16:08.297Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 15,
               "Title": "RouteConfig.cs",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\App_Start\\RouteConfig.cs",
               "RelativeDocumentMoniker": "IntroduccionC#sharp\\App_Start\\RouteConfig.cs",
@@ -118,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
               "Title": "About.cshtml",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Home\\About.cshtml",
               "RelativeDocumentMoniker": "IntroduccionC#sharp\\Views\\Home\\About.cshtml",
@@ -130,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "Suma.cshtml",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Views\\Prueba\\Suma.cshtml",
               "RelativeDocumentMoniker": "IntroduccionC#sharp\\Views\\Prueba\\Suma.cshtml",
@@ -142,19 +257,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "PruebaController.cs",
-              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\PruebaController.cs",
-              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Controllers\\PruebaController.cs",
-              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\PruebaController.cs",
-              "RelativeToolTip": "IntroduccionC#sharp\\Controllers\\PruebaController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-01T05:08:27.574Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "IntroduccionC#sharp\\Controllers\\HomeController.cs",
@@ -163,6 +266,30 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-01T05:07:26.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WebApiConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\App_Start\\WebApiConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T05:16:08.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "IntroduccionC#sharp\\Models\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\Oscar\\Documents\\Desarrollo WEb\\IntroduccionC#sharp\\IntroduccionC#sharp\\Models\\Pelicula.cs",
+              "RelativeToolTip": "IntroduccionC#sharp\\Models\\Pelicula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T02:29:39.377Z"
             }
           ]
         }

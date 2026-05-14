@@ -2,8 +2,9 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Web;
+using IntroduccionC_sharp.Models;
 
-namespace IntroduccionC_sharp.Models
+namespace IntroduccionC_sharp.Services
 {
     public class PeliculasService
     {
